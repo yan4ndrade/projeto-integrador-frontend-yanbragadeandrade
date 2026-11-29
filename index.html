@@ -73,8 +73,20 @@ que é quem cria o contexto, e o dropdown fica por cima dos cards. -->
         </section>
         <section class="card" id="painel">
             <h2>Painel de habilidades</h2>
-            <p id="resumo"></p>
+            <label for="busca">Buscar habilidade:</label>
+            <input type="search" id="busca" name="busca">
+            <p id="resumo" aria-live="polite"></p>
             <ul id="lista-habilidades"></ul>
+            <form id="form-nova">
+                <fieldset>
+                    <legend>Adicionar habilidade</legend>
+                    <label for="nova-nome">Nome:</label>
+                    <input type="text" id="nova-nome" name="nome" required>
+                    <label for="nova-nivel">Nível (0 a 100):</label>
+                    <input type="number" id="nova-nivel" name="nivel" min="0" max="100" required>
+                    <button type="submit" class="botao">Adicionar</button>
+                </fieldset>
+            </form>
         </section>
         <section class="card" id="projetos">
             <h2>Projetos</h2>
