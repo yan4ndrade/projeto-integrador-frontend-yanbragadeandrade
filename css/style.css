@@ -50,6 +50,9 @@ input, textarea { font-size: 1rem; padding: 0.4rem; }
   align-items: center;            
   padding: 1rem;
   background: var(--cor-primaria);
+  position: sticky;
+  top: 0;
+  z-index: 100; /* vai no elemento que cria o contexto de empilhamento (a navbar), e não só no dropdown */
 }
 .navbar a { color: #ffffff; text-decoration: none; }
 .logo { font-size: 1.25rem; font-weight: bold; }
@@ -77,3 +80,36 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .grade li:first-child { border: 2px solid var(--cor-destaque); }
 .grade li:nth-child(even) { background: #eaf1fb; }
 .grade li:hover { transform: translateY(-4px); }
+html { scroll-padding-top: 4rem; } 
+.menu a.ativo { border-bottom: 2px solid var(--cor-destaque); }
+.tem-dropdown { position: relative; }
+.dropdown {
+  display: none;
+  position: absolute;
+  top: 100%;   
+  left: 0;
+  min-width: 10rem;
+  margin: 0;
+  padding: 0.5rem 1rem;
+  list-style: none;
+  background: var(--cor-primaria);
+  z-index: 1;
+}
+.dropdown a { display: block; padding: 0.4rem 0; }
+.tem-dropdown:hover .dropdown,
+.tem-dropdown:focus-within .dropdown { display: block; }
+.menu-hamburguer {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  padding: 0.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+.barra { width: 24px; height: 3px; background: #ffffff; }
+@media (max-width: 640px) {
+  .menu-hamburguer { display: flex; }
+  .navbar { flex-wrap: wrap; }
+  .menu { flex-basis: 100%; flex-wrap: wrap; } 
+}
