@@ -113,3 +113,13 @@ html { scroll-padding-top: 4rem; }
   .navbar { flex-wrap: wrap; }
   .menu { flex-basis: 100%; flex-wrap: wrap; } 
 }
+#lista-habilidades { list-style: none; padding: 0; }
+#lista-habilidades li {
+  padding: 0.75rem;
+  margin-bottom: 0.5rem;
+  background: var(--cor-fundo);
+  border-left: 6px solid #999999;
+}
+#lista-habilidades .avancado { border-left-color: #107c41; }
+#lista-habilidades .intermediario { border-left-color: var(--cor-destaque); }
+#lista-habilidades .iniciante { border-left-color: #c2410c; }
