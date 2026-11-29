@@ -9,6 +9,15 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<nav class="navbar" aria-label="Navegação principal">
+    <a href="#sobre" class="logo">Yan Andrade</a>
+    <ul class="menu">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#contato">Contato</a></li>
+    </ul>
+</nav>
     <header>
         <h1 id="titulo-principal">Portfólio de Yan Braga de Andrade</h1>
         <!-- Escolhi SVG para o logotipo: é uma imagem estática, fica nítida em qualquer tamanho e aceita nome acessível. -->
@@ -21,12 +30,12 @@
         <p>Este portfólio apresenta minhas habilidades e projetos como estudante de desenvolvimento front-end.</p>
     </header>
     <main>
-        <section class="card destaque">
+        <section class="card destaque" id="sobre">
             <h2>Sobre mim</h2>
             <img src="assets/images/foto-perfil.jpg" alt="Foto de Yan Braga de Andrade sério, de braços cruzados, vestindo camisa preta">
             <p>Sou estudante de desenvolvimento front-end, aprendendo a criar interfaces web funcionais e bem estruturadas.</p>
         </section>
-        <section class="card">
+        <section class="card" id="video">
             <h2>Demonstração em vídeo</h2>
             <video controls width="640" poster="assets/images/poster-demo.png" preload="metadata">
                 <source src="assets/video/demo-python.mp4" type="video/mp4">
@@ -35,9 +44,9 @@
                    <a href="assets/video/demo-python.mp4">Baixe o vídeo</a>.</p>
             </video>
         </section>
-        <section class="card">
+        <section class="card" id="habilidades">
             <h2>Minhas Habilidades</h2>
-            <ul>
+            <ul class="grade">
                 <li>HTML5</li>
                 <li>Python Intermediário</li>
                 <li>Git e GitHub</li>
@@ -47,7 +56,7 @@
                 <p>Nível das habilidades: HTML 90, CSS 70, JavaScript 40, Git 60, GitHub 50.</p>
             </canvas>
         </section>
-        <section class="card">
+        <section class="card" id="projetos">
             <h2>Projetos</h2>
             <table>
                 <thead>
@@ -68,14 +77,14 @@
                 </tbody>
             </table>
         </section>
-        <section class="card">
+        <section class="card" id="referencias">
             <h2>Referências</h2>
             <p> 
                 Para aprender mais sobre desenvolvimento web, recomendo a 
                 <a href="https://developer.mozilla.org/pt-BR/" target="_blank" rel="noopener noreferrer">documentação da MDN</a>.   
             </p>
         </section>
-        <section class="card">
+        <section class="card" id="contato">
             <h2>Fale Comigo</h2>
             <form>
                 <fieldset>
