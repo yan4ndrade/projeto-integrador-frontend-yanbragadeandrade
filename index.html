@@ -3,11 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="data:,">
     <title>Portfólio - Yan Braga de Andrade</title>
 </head>
 <body>
     <header>
         <h1>Portfólio de Yan Braga de Andrade</h1>
+        <!-- Escolhi SVG para o logotipo: é uma imagem estática, fica nítida em qualquer tamanho e aceita nome acessível. -->
+        <!-- Teste feito: ao redimensionar a janela e dar zoom, o SVG continua nítido (é vetorial, por causa do viewBox). -->
+        <svg viewBox="0 0 100 100" width="80" height="80" role="img" aria-labelledby="titulo-logo">
+            <title id="titulo-logo">Logotipo do portfólio: círculo azul com as letras YA</title>
+            <circle cx="50" cy="50" r="45" fill="#1F4E79" />
+            <text x="50" y="62" font-size="36" text-anchor="middle" fill="#FFFFFF">YA</text>
+        </svg>
         <p>Este portfólio apresenta minhas habilidades e projetos como estudante de desenvolvimento front-end.</p>
     </header>
     <main>
@@ -32,6 +40,10 @@
                 <li>Python Intermediário</li>
                 <li>Git e GitHub</li>
             </ul>
+            <!-- Escolhi Canvas para o gráfico porque ele é animado: o desenho é refeito a cada quadro. -->
+            <canvas id="grafico-habilidades" width="400" height="220" role="img" aria-label="Gráfico de barras com o nível de cada habilidade">
+                <p>Nível das habilidades: HTML 90, CSS 70, JavaScript 40, Git 60, GitHub 50.</p>
+            </canvas>
         </section>
         <section>
             <h2>Projetos</h2>
@@ -45,7 +57,7 @@
                 <tbody>
                     <tr>    
                         <td>Portfólio Pessoal</td>
-                        <td>HTML, CSS, JS</td>
+                        <td>HTML e Python</td>
                     </tr>
                     <tr>
                         <td>Projeto Integrador</td>
@@ -90,5 +102,6 @@
     <footer>
         <p>Entre em contato: <a href="mailto:yanandradepf@gmail.com">yanandradepf@gmail.com</a></p>
     </footer>
+<script src="js/grafico.js" defer></script>
 </body>
 </html>
