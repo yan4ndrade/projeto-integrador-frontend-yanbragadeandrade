@@ -52,7 +52,7 @@ input, textarea { font-size: 1rem; padding: 0.4rem; }
   background: var(--cor-primaria);
   position: sticky;
   top: 0;
-  z-index: 100; /* vai no elemento que cria o contexto de empilhamento (a navbar), e não só no dropdown */
+  z-index: 100; 
 }
 .navbar a { color: #ffffff; text-decoration: none; }
 .logo { font-size: 1.25rem; font-weight: bold; }
