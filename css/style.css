@@ -44,3 +44,36 @@ th { background: var(--cor-primaria); color: #ffffff; }
 ul { list-style-type: square; }
 label { display: block; margin-top: 0.75rem; }
 input, textarea { font-size: 1rem; padding: 0.4rem; }
+.navbar {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;            
+  padding: 1rem;
+  background: var(--cor-primaria);
+}
+.navbar a { color: #ffffff; text-decoration: none; }
+.logo { font-size: 1.25rem; font-weight: bold; }
+.menu { display: flex; gap: 1.5rem; list-style: none; margin: 0; padding: 0; }
+.menu a { padding: 0.5rem 0; }
+.menu a:hover, .menu a:focus-visible { color: var(--cor-destaque); }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 3px solid var(--cor-destaque);
+  outline-offset: 2px;
+}
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+.grade li {
+  background: var(--cor-fundo);
+  border: 1px solid #d0d7e2;
+  border-radius: var(--raio);
+  padding: 1rem;
+  transition: transform 0.2s ease;
+}
+.grade li:first-child { border: 2px solid var(--cor-destaque); }
+.grade li:nth-child(even) { background: #eaf1fb; }
+.grade li:hover { transform: translateY(-4px); }
