@@ -111,7 +111,8 @@ html { scroll-padding-top: 4rem; }
 @media (max-width: 640px) {
   .menu-hamburguer { display: flex; }
   .navbar { flex-wrap: wrap; }
-  .menu { flex-basis: 100%; flex-wrap: wrap; } 
+  .menu { display: none; flex-direction: column; flex-basis: 100%; }
+  .menu.aberto { display: flex; }
 }
 #lista-habilidades { list-style: none; padding: 0; }
 #lista-habilidades li {
@@ -123,3 +124,9 @@ html { scroll-padding-top: 4rem; }
 #lista-habilidades .avancado { border-left-color: #107c41; }
 #lista-habilidades .intermediario { border-left-color: var(--cor-destaque); }
 #lista-habilidades .iniciante { border-left-color: #c2410c; }
+#lista-habilidades li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
