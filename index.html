@@ -5,10 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="data:,">
     <title>Portfólio - Yan Braga de Andrade</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
-        <h1>Portfólio de Yan Braga de Andrade</h1>
+        <h1 id="titulo-principal">Portfólio de Yan Braga de Andrade</h1>
         <!-- Escolhi SVG para o logotipo: é uma imagem estática, fica nítida em qualquer tamanho e aceita nome acessível. -->
         <!-- Teste feito: ao redimensionar a janela e dar zoom, o SVG continua nítido (é vetorial, por causa do viewBox). -->
         <svg viewBox="0 0 100 100" width="80" height="80" role="img" aria-labelledby="titulo-logo">
@@ -19,12 +21,12 @@
         <p>Este portfólio apresenta minhas habilidades e projetos como estudante de desenvolvimento front-end.</p>
     </header>
     <main>
-        <section>
+        <section class="card destaque">
             <h2>Sobre mim</h2>
             <img src="assets/images/foto-perfil.jpg" alt="Foto de Yan Braga de Andrade sério, de braços cruzados, vestindo camisa preta">
             <p>Sou estudante de desenvolvimento front-end, aprendendo a criar interfaces web funcionais e bem estruturadas.</p>
         </section>
-        <section>
+        <section class="card">
             <h2>Demonstração em vídeo</h2>
             <video controls width="640" poster="assets/images/poster-demo.png" preload="metadata">
                 <source src="assets/video/demo-python.mp4" type="video/mp4">
@@ -33,7 +35,7 @@
                    <a href="assets/video/demo-python.mp4">Baixe o vídeo</a>.</p>
             </video>
         </section>
-        <section>
+        <section class="card">
             <h2>Minhas Habilidades</h2>
             <ul>
                 <li>HTML5</li>
@@ -45,9 +47,9 @@
                 <p>Nível das habilidades: HTML 90, CSS 70, JavaScript 40, Git 60, GitHub 50.</p>
             </canvas>
         </section>
-        <section>
+        <section class="card">
             <h2>Projetos</h2>
-            <table border="1">
+            <table>
                 <thead>
                     <tr>
                         <th>Projeto</th>
@@ -66,14 +68,14 @@
                 </tbody>
             </table>
         </section>
-        <section>
+        <section class="card">
             <h2>Referências</h2>
             <p> 
                 Para aprender mais sobre desenvolvimento web, recomendo a 
                 <a href="https://developer.mozilla.org/pt-BR/" target="_blank" rel="noopener noreferrer">documentação da MDN</a>.   
             </p>
         </section>
-        <section>
+        <section class="card">
             <h2>Fale Comigo</h2>
             <form>
                 <fieldset>
@@ -94,7 +96,7 @@
                     <label for="mensagem">Mensagem:</label>
                     <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
 
-                    <button type="submit">Enviar</button>
+                    <button type="submit" class="botao">Enviar</button>
                 </fieldset>
             </form>
         </section>
