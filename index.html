@@ -9,12 +9,25 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<!-- Empilhamento: a .navbar (sticky + z-index: 100) cria o próprio contexto de empilhamento. 
+ Os itens da grade usam transform no hover, que também cria contextos. Por isso o z-index foi colocado na .navbar,
+que é quem cria o contexto, e o dropdown fica por cima dos cards. -->
 <nav class="navbar" aria-label="Navegação principal">
     <a href="#sobre" class="logo">Yan Andrade</a>
-    <ul class="menu">
-        <li><a href="#sobre">Sobre</a></li>
+    <button id="botao-menu" class="menu-hamburguer" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+        <span class="barra"></span><span class="barra"></span><span class="barra"></span>
+    </button>
+    <ul class="menu" id="menu-principal">
+        <li><a href="#sobre" class="ativo">Sobre</a></li>
         <li><a href="#habilidades">Habilidades</a></li>
         <li><a href="#projetos">Projetos</a></li>
+        <li class="tem-dropdown">
+            <a href="#video">Mais</a>
+            <ul class="dropdown">
+                <li><a href="#video">Vídeo</a></li>
+                <li><a href="#referencias">Referências</a></li>
+            </ul>
+        </li>
         <li><a href="#contato">Contato</a></li>
     </ul>
 </nav>
